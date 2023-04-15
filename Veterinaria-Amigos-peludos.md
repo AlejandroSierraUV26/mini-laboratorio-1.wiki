@@ -5,4 +5,7 @@ Realizaremos una veterinaria a través de un menú por consola que se le asignar
 1. Insertar mascota : (se debe ingresar el nombre de una mascota, con su edad, cantidad de patas, cantidad de vacunas, precio de la mascota, raza de la mascota, el país de origen, color del pelaje)
 Claro que para esta opción es necesario crear una clase que le llamaremos Mascota.java
 ![image](https://user-images.githubusercontent.com/105499615/232252942-d4eb5582-0a19-4e07-bb06-2e2d73d07e58.png)
-2. Actualizar mascota
+2. Actualizar mascota: Aquí se registrará si nuestro cliente desea cambiar información sobre su mascota ya sea el nombre, la edad, el total de vacunas y si desea agregar una nueva y cambiar el precio de la mascota.
+![image](https://user-images.githubusercontent.com/105499615/232253375-d7ca4f43-f8d6-485d-bc20-da1274457d7e.png)
+3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria.
+![image](https://user-images.githubusercontent.com/105499615/232253436-558799a0-baac-43c9-8b29-7c7593fea7aa.png)
