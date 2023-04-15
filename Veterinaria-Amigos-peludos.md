@@ -9,3 +9,6 @@ Claro que para esta opción es necesario crear una clase que le llamaremos Masco
 ![Actualizar mascota](https://user-images.githubusercontent.com/105499615/232254396-334bcd29-25a1-4b90-8d2f-772fc1bb63e6.png)
 3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria.
 ![Eliminar masctoa](https://user-images.githubusercontent.com/105499615/232254410-c07558e3-166f-46fd-bdcb-e5e6b919c5fb.png)
+4. Buscar Mascota: El usuario podrá buscar a su mascota en esta opción junto con los datos que nos ha proporcionado, y si no existe la mascota saltará un mensaje diciendo "Mascota no encontrada".
+![Buscar mascota](https://user-images.githubusercontent.com/105499615/232254855-393d0836-ce9c-4e3f-a95b-c263340a6738.png)
+5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria.
