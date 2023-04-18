@@ -15,3 +15,6 @@ Claro que para esta opción es necesario crear una clase que le llamaremos Masco
 ![Listar_Todas_Mascotas](https://user-images.githubusercontent.com/105499615/232668055-d9c593e1-e013-45fd-91fa-54315e31b78e.png)
 6. Vacuna malota: lo que se hace aquí es crear una lista de vacunas en la cual recorrerá con el nombre de todas las mascotas hasta saber si la mascota posee la vacuna malota, si posee la "Vacuna Malota" saldrá un mensaje diciendo "La mascota (nombre mascota) tiene la vacuna malota" y si ninguna mascota tiene esta vacuna saldrá otro mensaje que dirá "Ninguna mascota tiene la vacuna malota".
 ![Vacuna Malota](https://user-images.githubusercontent.com/105499615/232674645-925923a2-9b72-4d21-9601-5c17561b90ac.png)
+7. Mascotas más costosas: Aquí nos mostrará el top 5 de las mascotas más costosas. Suponga que n sea el numero de mascotas que hay en la veterinaria y si este es menor que 5 mostrará el top n de mascotas más costosas.
+![Precio Mayor mascotas](https://user-images.githubusercontent.com/105499615/232675328-63285027-8c76-4fcd-b459-3f70a213ca1a.png)
+
