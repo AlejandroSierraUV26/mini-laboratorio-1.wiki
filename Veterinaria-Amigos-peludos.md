@@ -17,4 +17,5 @@ Claro que para esta opción es necesario crear una clase que le llamaremos Masco
 ![Vacuna Malota](https://user-images.githubusercontent.com/105499615/232674645-925923a2-9b72-4d21-9601-5c17561b90ac.png)
 7. Mascotas más costosas: Aquí nos mostrará el top 5 de las mascotas más costosas. Suponga que n sea el numero de mascotas que hay en la veterinaria y si este es menor que 5 mostrará el top n de mascotas más costosas.
 ![Precio Mayor mascotas](https://user-images.githubusercontent.com/105499615/232675328-63285027-8c76-4fcd-b459-3f70a213ca1a.png)
-
+8. Origen Mascotas: Es una lista la cual recorre la nacionalidad de las mascotas registradas, si la mascota nació en algún país de Latinoamérica saldrá por mensaje "Su mascota (Nombre mascota) esta dentro de latinoamerica" y si es el caso contrario sería "Su mascota (Nombre mascota) tiene origen fuera de latinoamerica"
+![Origen Mascotas](https://user-images.githubusercontent.com/105499615/232676151-0507e8ed-c2cb-4921-81f5-0d29f45399ac.png)
