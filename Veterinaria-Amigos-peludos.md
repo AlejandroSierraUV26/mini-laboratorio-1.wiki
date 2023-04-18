@@ -19,3 +19,7 @@ Claro que para esta opción es necesario crear una clase que le llamaremos Masco
 ![Precio Mayor mascotas](https://user-images.githubusercontent.com/105499615/232675328-63285027-8c76-4fcd-b459-3f70a213ca1a.png)
 8. Origen Mascotas: Es una lista la cual recorre la nacionalidad de las mascotas registradas, si la mascota nació en algún país de Latinoamérica saldrá por mensaje "Su mascota (Nombre mascota) esta dentro de latinoamerica" y si es el caso contrario sería "Su mascota (Nombre mascota) tiene origen fuera de latinoamerica"
 ![Origen Mascotas](https://user-images.githubusercontent.com/105499615/232676151-0507e8ed-c2cb-4921-81f5-0d29f45399ac.png)
+9. Aplicar inyección: En esta opción el usuario podrá elegir que inyección ponerle a su mascota. Si la mascota ya tiene la vacuna mostrará un mensaje diciendo "Su mascota ya tiene esta inyeccion".
+![Aplicarinyeccion](https://user-images.githubusercontent.com/105499615/232678977-c601226f-4ed2-4946-a564-cd9a98609914.png)
+
+
