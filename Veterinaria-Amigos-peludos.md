@@ -3,13 +3,13 @@ Introducción:
 Seguimos trabajando con lo que hemos estado viendo en clase, con lo de perros y gatos.
 Realizaremos una veterinaria a través de un menú por consola que se le asignará una interfaz que tendrá las siguientes opciones:
 1. Insertar mascota : (se debe ingresar el nombre de una mascota, con su edad, cantidad de patas, cantidad de vacunas, precio de la mascota, raza de la mascota, el país de origen, color del pelaje)
-Claro que para esta opción es necesario crear una clase que le llamaremos Mascota.java
+Claro que para esta opción es necesario crear una clase que le llamaremos Mascota.java 
 ![Insertar mascota](https://user-images.githubusercontent.com/105499615/232253725-2316eea9-9975-4f53-9a24-0021e2e7b9eb.png)
 2. Actualizar mascota: Aquí se registrará si nuestro cliente desea cambiar información sobre su mascota ya sea el nombre, la edad, el total de vacunas y si desea agregar una nueva y cambiar el precio de la mascota.
 ![Actualizar mascota](https://user-images.githubusercontent.com/105499615/232254396-334bcd29-25a1-4b90-8d2f-772fc1bb63e6.png)
 3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria.
 ![Eliminar masctoa](https://user-images.githubusercontent.com/105499615/232254410-c07558e3-166f-46fd-bdcb-e5e6b919c5fb.png)
-4. Buscar Mascota: El usuario podrá buscar a su mascota en esta opción junto con los datos que nos ha proporcionado, y si no existe la mascota saltará un mensaje diciendo "Mascota no encontrada".
+4. Buscar Mascota: El usuario podrá buscar a su mascota en esta opción junto con los datos que nos ha proporcionado, y si no existe la mascota, saltará un mensaje diciendo "Mascota no encontrada".
 ![Buscar mascota](https://user-images.githubusercontent.com/105499615/232254855-393d0836-ce9c-4e3f-a95b-c263340a6738.png)
-5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria.
+5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria y si por alguna razón el usuario. Si por alguna razón el usuario en un inicio al abrir el programa le da click sobre la opción de "Lista de Mascotas" y no hay ninguna mascota en la base de datos, le saltará un mensaje diciendo "No hay mascotas en la veterinaria".
 ![Listar_Todas_Mascotas](https://user-images.githubusercontent.com/105499615/232668055-d9c593e1-e013-45fd-91fa-54315e31b78e.png)
