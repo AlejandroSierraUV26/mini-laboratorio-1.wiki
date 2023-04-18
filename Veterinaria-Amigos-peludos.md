@@ -8,7 +8,7 @@ Claro que para esta opción es necesario crear una clase que le llamaremos Masco
 2. Actualizar mascota: Aquí se registrará si nuestro cliente desea cambiar información sobre su mascota ya sea el nombre, la edad, el total de vacunas y si desea agregar una nueva y cambiar el precio de la mascota.
 
 3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria y si la lista de mascotas se encuentra vacía, se le mostrará un mensaje por pantalla al usuario que le dirá "La lista está vacía. No puedes borrar más elementos."
-![Eliminar masctoa](https://user-images.githubusercontent.com/105499615/232254410-c07558e3-166f-46fd-bdcb-e5e6b919c5fb.png)
+![Delete mascota](https://user-images.githubusercontent.com/105499615/232677771-fe74c83b-18b0-4a02-8a8c-21ce726c1927.png)
 4. Buscar Mascota: El usuario podrá buscar a su mascota en esta opción junto con los datos que nos ha proporcionado, y si no existe la mascota, saltará un mensaje diciendo "Al parecer esa mascota no esta aqui".
 ![Buscar mascota](https://user-images.githubusercontent.com/105499615/232254855-393d0836-ce9c-4e3f-a95b-c263340a6738.png)
 5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria y si por alguna razón el usuario. Si por alguna razón el usuario en un inicio al abrir el programa le da click sobre la opción de "Lista de Mascotas" y no hay ninguna mascota en la base de datos, le saltará un mensaje diciendo "No hay mascotas en la veterinaria".
