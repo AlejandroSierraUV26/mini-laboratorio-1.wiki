@@ -20,9 +20,5 @@ Se eliminó esta clase para dar entrada a que el usuario digite por texto la raz
 
 5. Clase Vacuna.java:
 ![Vacuna](https://user-images.githubusercontent.com/105499615/232255342-c97abd28-68cb-4366-860f-ffbfe311e1a9.png)
-6. Clase Mascota.java:
-![Mascota](https://user-images.githubusercontent.com/105499615/232255396-aa7d0f75-63af-417b-9b64-54c8ffeeb2d7.png)
-7. Aplicar_Inyecion.java:
-![Aplicarinyecion](https://user-images.githubusercontent.com/105499615/232666500-8d7f9e4f-05bd-4638-8e36-57af78264547.png)
-
-Se creo una lista de vacunas con opciones y digitará por texto cual desea que se le aplique a su mascota.
+6. Clase Mascota.java: Al final, aparecerá la "interfaz" por consola que se le mostrará al usuario
+![Mascota](https://user-images.githubusercontent.com/105499615/233210765-272257be-c2b9-4251-9323-88e2ea8e51c8.png)
