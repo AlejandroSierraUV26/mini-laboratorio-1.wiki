@@ -2,14 +2,36 @@ Mini-Proyecto
 Introducción:
 Seguimos trabajando con lo que hemos estado viendo en clase, con lo de perros y gatos.
 Realizaremos una veterinaria a través de un menú por consola que se le asignará una interfaz que tendrá las siguientes opciones:
-1. Insertar mascota : (se debe ingresar el nombre de una mascota, con su edad, cantidad de patas, cantidad de vacunas, precio de la mascota, raza de la mascota, el país de origen, color del pelaje)
-Claro que para esta opción es necesario crear una clase que le llamaremos Mascota.java 
-![Insertar_mascota](https://user-images.githubusercontent.com/105499615/233212116-19574fd1-6990-462c-a3b1-a5e5b14875f7.png)
+1. Insertar mascota : el usuario deberá ingresar por consola el nombre de la mascota, con su edad, cantidad de patas, el color de su pelaje, precio de la mascota, su raza y el país de origen y por último elegir si es un perro o gato y si elige "perro" le saldrá un mensaje que le dirá "Usted eligió perro" en caso de elegir al gato pues seria "Usted eligió gato". Claro que para esta opción es necesario crear una clase que le llamaremos Mascota.java. 
+![Mascotain](https://user-images.githubusercontent.com/105499615/233219711-9c0de8da-3b30-4ec9-944b-e29dab3cbc03.png)
+![Insertar](https://user-images.githubusercontent.com/105499615/233219721-8c46f03a-e8ef-4031-9fee-ed51ebb6817a.png)
+2. Actualizar mascota: De primeras, aqui se verá si en la veterinaria hay mascotas registradas, si no hay mascotas registradas, saldrá por mensaje "No hay Mascotas en la Veterinaria" y como no hay mascotas para actualizar saldrá otro mensaje diciendo "No es posible Actualizar Mascota".
+El usuario podrá elegir entre las siguientes opciones: 
 
-2. Actualizar mascota: Aquí se registrará si nuestro cliente desea cambiar información sobre su mascota ya sea el nombre, la edad, el total de vacunas y si desea agregar una nueva y cambiar el precio de la mascota.
-![Actualizar](https://user-images.githubusercontent.com/105499615/232678006-68d3c0fc-04fe-46b8-9786-1973f60f4dc3.png)
+a. Cambia el nombre de la mascota.
+
+b. Cambiar la edad de la mascota.
+
+c. Cambiar el total de vacunas y agregar una nueva.
+
+d. Cambiar el precio de la mascota.
+
+Dependiendo de que elija el usuario saldrán los siguientes mensajes:
+ ----------------------------------------------------------------------------
+e. "Nombre actual (nombre de la mascota) " --> "Ingrese el nuevo nombre de la mascota" --> "Nombre nuevo (el nombre elegido)".
+
+f. "Cambiar edad" ---> "edad actual" --> "Ingrese la edad nueva de la mascota" --> "Edad nueva (edad nueva)".
+
+g. "Ingrese el nombre de la vacuna" (a colocar) --> "Cantidad de vacunas actuales (muestra la cantidad que tiene la mascota)".
+
+e. "Cambiar precio" --> "Precio anterior" --> "Ingrese el precio nuevo de su mascota" --> "Precio nuevo (precio elegido)".
+
+Y si se intenta colocar el nombre de una mascota no registrada se mostrará el siguiente mensaje "Al parecer esa mascota no esta aqui".
+
+![Actualizar](https://user-images.githubusercontent.com/105499615/233219600-e87173f1-6306-4ee3-86bd-76a1ef03f986.png)
+![Mascotaliza](https://user-images.githubusercontent.com/105499615/233219610-7d43b1f3-cb6f-4579-833e-9ef233576b80.png)
 3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria y si la lista de mascotas se encuentra vacía, se le mostrará un mensaje por pantalla al usuario que le dirá "La lista está vacía. No puedes borrar más elementos."
-![Delete mascota](https://user-images.githubusercontent.com/105499615/232677771-fe74c83b-18b0-4a02-8a8c-21ce726c1927.png)
+![Abismo](https://user-images.githubusercontent.com/105499615/233226881-5324e217-9bd4-4d3a-8219-a62b93ed5340.png)
 4. Buscar Mascota: El usuario podrá buscar a su mascota en esta opción junto con los datos que nos ha proporcionado, y si no existe la mascota, saltará un mensaje diciendo "Al parecer esa mascota no esta aqui".
 ![Buscar](https://user-images.githubusercontent.com/105499615/232678615-43c65317-27cc-46a1-9410-25bcbe2504bf.png)
 5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria y si por alguna razón el usuario. Si por alguna razón el usuario en un inicio al abrir el programa le da click sobre la opción de "Lista de Mascotas" y no hay ninguna mascota en la base de datos, le saltará un mensaje diciendo "No hay mascotas en la veterinaria".
