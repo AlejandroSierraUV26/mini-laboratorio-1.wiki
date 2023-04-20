@@ -59,12 +59,25 @@ Pero si en la veterinaria hay mascotas, se abrirá una lista con los datos de ca
 
 ![Vacuna](https://user-images.githubusercontent.com/105499615/233503130-16ecf1ca-ea96-4d98-b317-937dec1fde78.png)
 
-7. Mascotas más costosas: Aquí nos mostrará el top 5 de las mascotas más costosas. Suponga que n sea el numero de mascotas que hay en la veterinaria y si este es menor que 5 mostrará el top n de mascotas más costosas.
+7. Mascotas más costosas: Aquí nos mostrará el top 5 de las mascotas más costosas. Si no hay ninguna mascota registrada en la veterinaria, aparecerá un mensaje que dice "No hay Mascotas en la veterinaria".
+Después de que los usuarios empiecen a registrar datos de sus mascotas, dependiendo del precio de la mascota, este se ira guardando hasta llegar a la cantidad de 5 mascotas con precio, una vez llegado a esta cifra, se evaluará cada una de las mascotas, y dependiendo de que precio sea el mayor pues ocupará el primer puesto.
+
+"Mascota (puesto)"
+
+"nombre mascota"
+
+"precio mascota"
 
 ![Precio Mayor](https://user-images.githubusercontent.com/105499615/233503690-6454e742-66f7-40f5-886b-1f85aca90d18.png)
 
-8. Origen Mascotas: Es una lista la cual recorre la nacionalidad de las mascotas registradas, si la mascota nació en algún país de Latinoamérica saldrá por mensaje "Su mascota (Nombre mascota) esta dentro de latinoamerica" y si es el caso contrario sería "Su mascota (Nombre mascota) tiene origen fuera de latinoamerica"
-![Origen Mascotas](https://user-images.githubusercontent.com/105499615/232676151-0507e8ed-c2cb-4921-81f5-0d29f45399ac.png)
+8. Origen Mascotas: Es una lista la cual recorre la nacionalidad de las mascotas registradas, si la mascota nació en algún país de Latinoamérica saldrá por mensaje "Su mascota (Nombre mascota) esta dentro de latinoamerica" y si es el caso contrario sería "Su mascota (Nombre mascota) tiene origen fuera de latinoamerica" y si el usuario digita el nombre de una mascota que no se encuentra registrada le saldrá lo siguiente:
+
+"No es posible Conocer el origen de la Mascota".
+
+Y si en un inicio el usuario selecciona esta opción y no hay ninguna mascota registrada en la veterinaria le mostrará este mensaje "No hay mascotas en la veterinaria".
+
+![Pais](https://user-images.githubusercontent.com/105499615/233507323-3d5402d2-36cc-440b-8716-9051b90b6c77.png)
+
 9. Aplicar inyección: En esta opción el usuario podrá elegir que inyección ponerle a su mascota. Si la mascota ya tiene la vacuna mostrará un mensaje diciendo "Su mascota ya tiene esta inyeccion".
 ![Aplicarinyeccion](https://user-images.githubusercontent.com/105499615/232678977-c601226f-4ed2-4946-a564-cd9a98609914.png)
 
