@@ -30,8 +30,9 @@ Y si se intenta colocar el nombre de una mascota no registrada se mostrará el s
 
 ![Actualizar](https://user-images.githubusercontent.com/105499615/233219600-e87173f1-6306-4ee3-86bd-76a1ef03f986.png)
 ![Mascotaliza](https://user-images.githubusercontent.com/105499615/233219610-7d43b1f3-cb6f-4579-833e-9ef233576b80.png)
-3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria y si la lista de mascotas se encuentra vacía, se le mostrará un mensaje por pantalla al usuario que le dirá "La lista está vacía. No puedes borrar más elementos."
-![Abismo](https://user-images.githubusercontent.com/105499615/233226881-5324e217-9bd4-4d3a-8219-a62b93ed5340.png)
+3. Eliminar mascota : Esta opción es para eliminar toda la información sobre la mascota registrada en la base de datos de la  veterinaria y si la lista de mascotas se encuentra vacía, se le mostrará un mensaje por consola al usuario que le dirá "No hay Mascotas en la Veterinaria" y como no hay mascotas, saldrá otro mensaje diciendo "No es posible Eliminar Mascota".
+En caso de que si existan mascotas en la veterinaria y el usuario desee borrar a una mascota se mostrará un mensaje diciendo "Se elimino mascota".
+![Actualizar](https://user-images.githubusercontent.com/105499615/233228338-109a2bd3-976a-4a96-9ab4-6ade7eb1e5fc.png)
 4. Buscar Mascota: El usuario podrá buscar a su mascota en esta opción junto con los datos que nos ha proporcionado, y si no existe la mascota, saltará un mensaje diciendo "Al parecer esa mascota no esta aqui".
 ![Buscar](https://user-images.githubusercontent.com/105499615/232678615-43c65317-27cc-46a1-9410-25bcbe2504bf.png)
 5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria y si por alguna razón el usuario. Si por alguna razón el usuario en un inicio al abrir el programa le da click sobre la opción de "Lista de Mascotas" y no hay ninguna mascota en la base de datos, le saltará un mensaje diciendo "No hay mascotas en la veterinaria".
