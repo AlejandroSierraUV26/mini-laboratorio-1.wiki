@@ -51,10 +51,18 @@ Pero si en la veterinaria hay mascotas, se abrirá una lista con los datos de ca
 
 ![Mascotas](https://user-images.githubusercontent.com/105499615/233229850-dece6946-8be5-49b3-a517-1152cfe86b1a.png)
 
-6. Vacuna malota: lo que se hace aquí es crear una lista de vacunas en la cual recorrerá con el nombre de todas las mascotas hasta saber si la mascota posee la vacuna malota, si posee la "Vacuna Malota" saldrá un mensaje diciendo "La mascota (nombre mascota) tiene la vacuna malota" y si ninguna mascota tiene esta vacuna saldrá otro mensaje que dirá "Ninguna mascota tiene la vacuna malota".
-![Vacuna Malota](https://user-images.githubusercontent.com/105499615/232674645-925923a2-9b72-4d21-9601-5c17561b90ac.png)
+6. Vacuna malota: lo que se hace aquí es crear una lista de vacunas en la cual recorrerá con el nombre de todas las mascotas hasta saber si la mascota posee la vacuna malota, si posee la "Vacuna Malota" saldrá un mensaje diciendo "La mascota (nombre mascota) tiene la vacuna malota" y si no hay mascotas con la vacuna o no hay mascotas registradas en la veterinaria pueden salir dos mensajes. 
+
+"No hay Mascotas con Vacunas en la Veterinaria"
+
+"No es posible Conocer que Mascota tiene la vacuna MALOTA"
+
+![Vacuna](https://user-images.githubusercontent.com/105499615/233503130-16ecf1ca-ea96-4d98-b317-937dec1fde78.png)
+
 7. Mascotas más costosas: Aquí nos mostrará el top 5 de las mascotas más costosas. Suponga que n sea el numero de mascotas que hay en la veterinaria y si este es menor que 5 mostrará el top n de mascotas más costosas.
-![Precio Mayor mascotas](https://user-images.githubusercontent.com/105499615/232675328-63285027-8c76-4fcd-b459-3f70a213ca1a.png)
+
+![Precio Mayor](https://user-images.githubusercontent.com/105499615/233503690-6454e742-66f7-40f5-886b-1f85aca90d18.png)
+
 8. Origen Mascotas: Es una lista la cual recorre la nacionalidad de las mascotas registradas, si la mascota nació en algún país de Latinoamérica saldrá por mensaje "Su mascota (Nombre mascota) esta dentro de latinoamerica" y si es el caso contrario sería "Su mascota (Nombre mascota) tiene origen fuera de latinoamerica"
 ![Origen Mascotas](https://user-images.githubusercontent.com/105499615/232676151-0507e8ed-c2cb-4921-81f5-0d29f45399ac.png)
 9. Aplicar inyección: En esta opción el usuario podrá elegir que inyección ponerle a su mascota. Si la mascota ya tiene la vacuna mostrará un mensaje diciendo "Su mascota ya tiene esta inyeccion".
