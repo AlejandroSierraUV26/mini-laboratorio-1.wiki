@@ -38,8 +38,10 @@ En caso de que si existan mascotas en la veterinaria y el usuario desee borrar a
 En caso de que si se encuentren mascotas en la veterinaria le aparecerá la siguiente opción: "Ingrese el nombre de su mascota", una vez ingresado, se le mostrará al usuario los datos de la mascota con el nombre que escribió, y si el usuario digita el nombre de una mascota que no se encuentra en la veterinaria le aparecerá el siguiente mensaje:
 "La mascota no existe en la veterinaria, ingresala."
 ![Actualizar](https://user-images.githubusercontent.com/105499615/233228338-109a2bd3-976a-4a96-9ab4-6ade7eb1e5fc.png)
-5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria y si por alguna razón el usuario. Si por alguna razón el usuario en un inicio al abrir el programa le da click sobre la opción de "Lista de Mascotas" y no hay ninguna mascota en la base de datos, le saltará un mensaje diciendo "No hay mascotas en la veterinaria".
-![Listar_Todas_Mascotas](https://user-images.githubusercontent.com/105499615/232668055-d9c593e1-e013-45fd-91fa-54315e31b78e.png)
+5. Listar todas las mascotas: Se mostrará en una lista todas las mascotas registradas en la veterinaria y si por alguna razón el usuario elige la opción de "Listar todas las mascotas" y no hay ninguna mascota en la veterinaria , le saltarán dos mensajes diciendo "No hay mascotas en la veterinaria" -- "No es posible Alistar las Mascotas".
+
+Pero si en la veterinaria hay mascotas, se abrirá una lista con los datos de cada una de las mascotas.
+![Mascotas](https://user-images.githubusercontent.com/105499615/233229850-dece6946-8be5-49b3-a517-1152cfe86b1a.png)
 6. Vacuna malota: lo que se hace aquí es crear una lista de vacunas en la cual recorrerá con el nombre de todas las mascotas hasta saber si la mascota posee la vacuna malota, si posee la "Vacuna Malota" saldrá un mensaje diciendo "La mascota (nombre mascota) tiene la vacuna malota" y si ninguna mascota tiene esta vacuna saldrá otro mensaje que dirá "Ninguna mascota tiene la vacuna malota".
 ![Vacuna Malota](https://user-images.githubusercontent.com/105499615/232674645-925923a2-9b72-4d21-9601-5c17561b90ac.png)
 7. Mascotas más costosas: Aquí nos mostrará el top 5 de las mascotas más costosas. Suponga que n sea el numero de mascotas que hay en la veterinaria y si este es menor que 5 mostrará el top n de mascotas más costosas.
