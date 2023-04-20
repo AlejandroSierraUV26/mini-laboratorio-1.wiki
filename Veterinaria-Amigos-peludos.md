@@ -78,7 +78,18 @@ Y si en un inicio el usuario selecciona esta opción y no hay ninguna mascota re
 
 ![Pais](https://user-images.githubusercontent.com/105499615/233507323-3d5402d2-36cc-440b-8716-9051b90b6c77.png)
 
-9. Aplicar inyección: En esta opción el usuario podrá elegir que inyección ponerle a su mascota. Si la mascota ya tiene la vacuna mostrará un mensaje diciendo "Su mascota ya tiene esta inyeccion".
-![Aplicarinyeccion](https://user-images.githubusercontent.com/105499615/232678977-c601226f-4ed2-4946-a564-cd9a98609914.png)
+9. Aplicar inyección: Si en un inicio el usuario elige esta opción y no hay mascotas en la veterinaria le dirá "No hay mascotas en la veterinaria" y suponiendo que el usuario desea ponerle una vacuna a su mascota pero esta ya la tiene le mostrará "No es posible aplicar Vacuna mascota".
 
+Se tienen 4 opciones para vacuna.
+Se le mostrará al usuario por consola "Ingrese que vacuna desea inyectar:
+
+-Malota
+
+-Rabia
+
+-Mejorcito
+
+-Alivio2000
+
+![Inyenccion](https://user-images.githubusercontent.com/105499615/233507918-84d0b350-57b1-4e3e-aa75-0cd29df4af61.png)
 
